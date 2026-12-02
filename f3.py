@@ -1,1 +1,2 @@
 print("come")
+print("go")
